@@ -151,11 +151,3 @@ import Minilib
 
 ---
 
-## 8. 我接下來想驗證的事
-
-因為我還沒有讀過實際的證明檔案，下一步我會：
-
-- [ ] 讀 `doc/tutorial.md` 與 `doc/axioms.md`，確認我對公理的理解沒有偏差。
-- [ ] 讀 `Minilib/Logic.lean`，看排中律是怎麼引入的。
-- [ ] 挑一個小定理（例如 De Morgan 律或 Cantor 定理），自己先證一次，再和原始碼比對。
-- [ ] 實際執行 `lake build` 與 `#print axioms`，親眼看結果。
